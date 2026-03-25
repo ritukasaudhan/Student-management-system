@@ -1,0 +1,129 @@
+* {
+    transition: all 0.2s ease;
+}
+
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    text-align: center;
+    color: white;
+}
+
+/* Header */
+.header {
+    background: rgba(0,0,0,0.2);
+    padding: 15px;
+}
+
+/* Footer */
+.footer {
+    margin-top: 30px;
+    padding: 10px;
+    background: rgba(0,0,0,0.2);
+}
+
+/* Container */
+.container {
+    max-width: 600px;
+    margin: auto;
+}
+
+/* Titles */
+h1 {
+    margin: 0;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+/* Form */
+form {
+    background: white;
+    color: black;
+    padding: 20px;
+    margin: 20px auto;
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+form:hover {
+    transform: scale(1.01);
+}
+
+/* Inputs */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid #667eea;
+}
+
+/* Search */
+#search {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin: 20px 0;
+}
+
+/* Buttons */
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+button[type="submit"] {
+    background: #4CAF50;
+}
+
+.edit-btn {
+    background: orange;
+}
+
+.delete-btn {
+    background: red;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: scale(1.05);
+}
+
+/* List */
+ul {
+    padding: 0;
+}
+
+/* Cards */
+li {
+    background: white;
+    color: black;
+    margin: 15px 0;
+    padding: 15px;
+    list-style: none;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+li:hover {
+    transform: scale(1.03);
+}
